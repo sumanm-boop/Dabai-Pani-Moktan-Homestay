@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact Dabai Pani Moktan Homestay to enquire about your stay.">
+<title>Contact & Enquiry | Dabai Pani Moktan Homestay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Dabai Pani Moktan Homestay home">
+    <img src="images/logo.webp" alt="Dabai Pani Moktan Homestay logo">
+    <div class="header-brand">
+    <h1>DABAI PANI MOKTAN HOMESTAY</h1>
+    <p>Unit of EXPLORE TOUR AND TRAVELS</p>
+</div>
+  </a>
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  <nav class="main-nav"><a href="index.html" class="">Home</a>
+<a href="about.html" class="">About Us</a>
+<a href="stay.html" class="">Stay & Dining</a>
+<a href="gallery.html" class="">Gallery</a>
+<a href="experiences.html" class="">Explore</a>
+<a href="contact.html" class="active">Contact</a><a class="nav-cta" href="contact.html#enquiry">Enquire Now</a></nav>
+</header>
+
+<main>
+
+<section class="page-hero short" style="background-image:url('images/contact.jpg')"><div class="page-hero-shade"></div><div class="container page-hero-content"><p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p><h1>Plan your stay<br><em>in the hills.</em></h1></div></section>
+<section class="section container contact-layout">
+ <div class="contact-info"><p class="eyebrow">CONTACT DETAILS</p><h2>Let's talk about<br><em>your visit.</em></h2><p>Send us your travel dates, number of guests and room requirements. We will get back to you with the details.</p>
+ <div class="contact-line"><span>PHONE / WHATSAPP</span><a href="tel:+919330699413">+91 93306 99413</a><a href="tel:+919831564141">+91 98315 64141</a></div>
+ <div class="contact-line"><span>ADDRESS</span><strong>Dawaipani, Darjeeling,<br>West Bengal, India</strong></div>
+ <a class="text-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dawaipani%2C%20Darjeeling%2C%20West%20Bengal">Open location in Google Maps ↗</a>
+ </div>
+ <div class="enquiry-panel" id="enquiry"><p class="eyebrow">STAY ENQUIRY</p><h3>Tell us about your trip</h3>
+ <form id="enquiryForm">
+  <label>Your name<input name="name" required placeholder="Enter your name"></label>
+  <div class="form-row"><label>Check-in date<input type="date" name="checkin" required></label><label>Check-out date<input type="date" name="checkout" required></label></div>
+  <div class="form-row"><label>Adults<input type="number" name="adults" min="1" value="2" required></label><label>Children<input type="number" name="children" min="0" value="0"></label></div>
+  <label>Rooms required<input type="number" name="rooms" min="1" max="3" value="1"></label>
+  <label>Message<textarea name="message" rows="3" placeholder="Any special requirements?"></textarea></label>
+  <button class="btn btn-green full-btn" type="submit">Send enquiry on WhatsApp ↗</button>
+  <p class="form-hint">This form opens WhatsApp with your enquiry details. Booking is confirmed only after availability is checked by the homestay.</p>
+ </form></div>
+</section>
+<section class="map-panel"><div class="container"><p class="eyebrow">FIND US</p><h2>Dawaipani,<br><em>Darjeeling.</em></h2><p>West Bengal, India</p><a class="btn btn-light" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dawaipani%2C%20Darjeeling%2C%20West%20Bengal">View on Google Maps ↗</a></div></section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-about">
+      <a href="index.html" class="footer-brand"><img src="images/logo.webp" alt="Dabai Pani Moktan Homestay logo"></a>
+      <p>A welcoming hill stay in Dawaipani, Darjeeling. A comfortable place for families, friends and small groups.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <a href="about.html">About Us</a>
+      <a href="stay.html">Stay & Dining</a>
+      <a href="gallery.html">Photo Gallery</a>
+      <a href="experiences.html">Explore Dawaipani</a>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <a href="tel:+919330699413">+91 93306 99413</a>
+      <a href="tel:+919831564141">+91 98315 64141</a>
+      <p>Dawaipani, Darjeeling,<br>West Bengal, India</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span class="year"></span> Dabai Pani Moktan Homestay</span>
+    <span>All rights reserved</span>
+  </div>
+</footer>
+<a class="whatsapp-float" href="https://wa.me/919330699413" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a>
+<script src="js/main.js"></script>
+
+</body>
+</html>
